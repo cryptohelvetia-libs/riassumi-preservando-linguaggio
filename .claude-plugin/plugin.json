@@ -1,6 +1,6 @@
 {
   "name": "riassumi-preservando-linguaggio",
-  "description": "Shortens a text in its original language by cutting only asides and digressions, keeping the author's words, their order and the thread. Use when a summary must subtract without paraphrasing.",
+  "description": "Shortens a text in its original language by cutting asides and digressions sentence by sentence, keeping the author's words, order and thread. Use when a summary must subtract without paraphrasing.",
   "author": {
     "name": "Tiziano Boccaccini"
   },
